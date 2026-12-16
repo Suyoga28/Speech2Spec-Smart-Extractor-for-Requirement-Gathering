@@ -1,0 +1,181 @@
+Sarah: Good morning! Am I speaking with Dr. Michael Carter?
+
+Dr. Michael Carter: Yes, this is Dr. Michael.
+
+Sarah: Hi Doctor, I'm Sarah, the Business Analyst assigned to your clinic management system project. Thank you for taking some time today.
+
+Dr. Michael Carter: Good morning, Sarah. No problem. We've been planning to digitize our clinic for quite some time now.
+
+Sarah: That's great to hear. Today's discussion is mainly to understand how your clinic operates and gather all the requirements for the system. I'll ask you a few questions so that we can understand exactly what you need. Does that sound okay?
+
+Dr. Michael Carter: Yes, absolutely.
+
+Sarah: Great. To begin with, could you tell me a little about your clinic?
+
+Dr. Michael Carter: Sure. We run a multi-specialty clinic with three doctors. We have one receptionist who manages appointments, patient registrations, and billing. Every day we see around seventy to eighty patients.
+
+Sarah: How do you currently manage appointments?
+
+Dr. Michael Carter: Everything is done manually. Patients either call us or walk into the clinic. The receptionist writes appointments in a register and sometimes in an Excel sheet.
+
+Sarah: Have you faced any issues with this process?
+
+Dr. Michael Carter: Quite a few. Sometimes appointments overlap, patient records are difficult to find, and if the receptionist is absent, it becomes very difficult for someone else to understand the schedule.
+
+Sarah: I understand. So one of the goals is to digitize appointment management.
+
+Dr. Michael Carter: Exactly. We want everything organized in one system.
+
+Sarah: Who will be using this application?
+
+Dr. Michael Carter: Patients, receptionists, doctors, and myself as the clinic administrator.
+
+Sarah: Should patients be able to book appointments online?
+
+Dr. Michael Carter: Yes. That would reduce a lot of phone calls.
+
+Sarah: Should patients create an account before booking?
+
+Dr. Michael Carter: Yes. I'd like patients to register using their name, mobile number, email address, age, gender, and address. Returning patients should be able to log in and book appointments quickly.
+
+Sarah: Should guest booking also be allowed?
+
+Dr. Michael Carter: No, I think registration should be compulsory because we need patient history.
+
+Sarah: Understood.
+
+Sarah: Let's talk about appointments. How should patients book them?
+
+Dr. Michael Carter: Patients should first select the doctor they want to consult. Then they should choose the available date and time slot. After confirming the appointment, both the patient and receptionist should receive confirmation.
+
+Sarah: Should every doctor have separate availability?
+
+Dr. Michael Carter: Yes. All three doctors have different working hours and different consultation timings.
+
+Sarah: Can doctors mark themselves unavailable?
+
+Dr. Michael Carter: Definitely. Sometimes doctors attend conferences or take leave. The receptionist or admin should be able to block those dates.
+
+Sarah: What should happen if all slots are booked?
+
+Dr. Michael Carter: The patient should be informed that no appointments are available for that day and should choose another date.
+
+Sarah: Makes sense.
+
+Sarah: Can patients cancel or reschedule appointments?
+
+Dr. Michael Carter: Yes, but only up to two hours before the appointment time.
+
+Sarah: Should the receptionist also have permission to reschedule appointments?
+
+Dr. Michael Carter: Yes, sometimes patients call us directly, so the receptionist should be able to modify appointments.
+
+Sarah: Understood.
+
+Sarah: Let's discuss patient records. What information would you like to maintain?
+
+Dr. Michael Carter: Every patient should have a digital profile containing personal details, medical history, allergies, previous consultations, prescriptions, diagnoses, and laboratory reports.
+
+Sarah: Should doctors be able to update these records after every consultation?
+
+Dr. Michael Carter: Absolutely. Every visit should be recorded so that doctors can easily see previous treatments.
+
+Sarah: Should patients also be able to view their records?
+
+Dr. Michael Carter: Yes, but only their own records. They should never be able to access someone else's information.
+
+Sarah: Of course.
+
+Sarah: Do you currently write prescriptions manually?
+
+Dr. Michael Carter: Yes. We'd like digital prescriptions instead.
+
+Sarah: What should a prescription include?
+
+Dr. Michael Carter: Patient name, consultation date, diagnosis, medicines, dosage, duration, special instructions, and the doctor's digital signature.
+
+Sarah: Should patients be able to download prescriptions?
+
+Dr. Michael Carter: Yes. They should be available as PDFs after every consultation.
+
+Sarah: That's noted.
+
+Sarah: Do you want the system to send appointment reminders?
+
+Dr. Michael Carter: Definitely. Many patients forget their appointments.
+
+Sarah: How would you like those reminders to be sent?
+
+Dr. Michael Carter: SMS reminders one day before the appointment and maybe another reminder two hours before the scheduled time.
+
+Sarah: Would email reminders also be useful?
+
+Dr. Michael Carter: Yes, but SMS is more important because almost everyone reads text messages.
+
+Sarah: Understood.
+
+Sarah: Let's move on to the receptionist's responsibilities. What should they be able to do?
+
+Dr. Michael Carter: Register new patients, book appointments, cancel or reschedule appointments, update patient details, generate bills, and check doctors' schedules.
+
+Sarah: Should receptionists have access to medical records?
+
+Dr. Michael Carter: Only basic patient information. Doctors should be the only ones who can edit medical history or prescriptions.
+
+Sarah: So role-based access is required.
+
+Dr. Michael Carter: Exactly.
+
+Sarah: What about administrators?
+
+Dr. Michael Carter: The administrator should have complete control over the system, including managing doctors, receptionists, clinic timings, consultation fees, holidays, and reports.
+
+Sarah: Speaking of reports, what kind of reports would you like?
+
+Dr. Michael Carter: Daily appointments, doctor-wise consultations, patient registrations, cancelled appointments, monthly revenue, and appointment trends.
+
+Sarah: Would reports showing the busiest doctor or busiest days also be useful?
+
+Dr. Michael Carter: Yes. That will help us plan our schedules better.
+
+Sarah: Do you require billing functionality?
+
+Dr. Michael Carter: Yes. After every consultation, the receptionist should generate a bill. It should include consultation charges, additional services if any, payment method, and receipt number.
+
+Sarah: Which payment methods should be supported?
+
+Dr. Michael Carter: Cash, UPI, debit cards, credit cards, and net banking.
+
+Sarah: Should payment status be recorded?
+
+Dr. Michael Carter: Yes. Every bill should clearly indicate whether payment has been completed or is pending.
+
+Sarah: That's noted.
+
+Sarah: Are there any security requirements we should consider?
+
+Dr. Michael Carter: Patient medical records are confidential. Access should be restricted according to user roles. Passwords should be encrypted, and the system should maintain backups regularly.
+
+Sarah: Understood.
+
+Sarah: Do you have any future plans that we should consider while designing the system?
+
+Dr. Michael Carter: Yes. In the future we'd like online video consultations, integration with diagnostic laboratories, and a mobile application for patients. But those aren't required in the first version.
+
+Sarah: That's helpful. We'll make sure the system can be expanded later.
+
+Sarah: Let me quickly summarize everything we've discussed. The system will allow patients to register, book appointments, select doctors, reschedule appointments, receive SMS reminders, and download digital prescriptions. Doctors will maintain complete patient medical records and generate prescriptions electronically.
+
+Sarah: Receptionists will manage appointments, patient registrations, billing, and schedules, while administrators will manage doctors, clinic settings, reports, and user permissions. The system will also provide detailed reports, secure patient records, role-based access, and support future expansion for telemedicine and mobile applications.
+
+Dr. Michael Carter: Yes, that's exactly what we need.
+
+Sarah: Wonderful. I'll prepare the Software Requirements Specification document based on today's discussion and share it with you for review.
+
+Dr. Michael Carter: Perfect. Thank you for understanding our requirements so clearly.
+
+Sarah: You're most welcome. Thank you for your time. Have a wonderful day.
+
+Dr. Michael Carter: You too. Goodbye.
+
+Sarah: Goodbye.

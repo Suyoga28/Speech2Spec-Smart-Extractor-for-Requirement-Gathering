@@ -1,0 +1,9 @@
+flask
+flask-cors
+groq
+httpx
+python-docx
+werkzeug
+gunicorn
+gevent
+python-dotenv

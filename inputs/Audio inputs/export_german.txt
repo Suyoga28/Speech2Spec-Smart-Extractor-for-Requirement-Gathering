@@ -1,0 +1,149 @@
+**Sarah:** Guten Morgen! Spreche ich mit Herrn Markus Schneider?
+
+**Markus Schneider:** Ja, Markus Schneider am Apparat.
+
+**Sarah:** Guten Morgen, Herr Schneider. Mein Name ist Sarah und ich bin die Business Analystin für Ihr Projekt zur Verwaltung von Exportdokumenten. Vielen Dank, dass Sie sich heute Zeit genommen haben.
+
+**Markus Schneider:** Guten Morgen, Sarah. Sehr gerne. Wir möchten unseren gesamten Dokumentationsprozess schon seit einiger Zeit digitalisieren.
+
+**Sarah:** Das freut mich zu hören. In unserem heutigen Gespräch möchte ich Ihr Unternehmen und Ihre Anforderungen besser verstehen. Ich werde Ihnen einige Fragen stellen, damit wir genau wissen, welche Funktionen das System haben soll. Ist das für Sie in Ordnung?
+
+**Markus Schneider:** Ja, selbstverständlich.
+
+**Sarah:** Könnten Sie mir zunächst etwas über Ihr Unternehmen erzählen?
+
+**Markus Schneider:** Natürlich. Unser Unternehmen exportiert Maschinen- und Engineering-Teile in verschiedene Länder Europas und Asiens. Für jede Lieferung müssen wir mehrere wichtige Dokumente erstellen und verwalten.
+
+**Sarah:** Welche Dokumente werden für jede Lieferung benötigt?
+
+**Markus Schneider:** Für jede Sendung benötigen wir eine Rechnung, eine Packliste, ein Ursprungszeugnis und die Versand- beziehungsweise Zollunterlagen. Ohne diese Dokumente kann eine Lieferung nicht abgewickelt werden.
+
+**Sarah:** Wie verwalten Sie diese Dokumente derzeit?
+
+**Markus Schneider:** Im Moment speichern wir sie in verschiedenen Ordnern auf unserem Server. Einige Mitarbeiter verwenden zusätzlich E-Mails oder lokale Dateien. Das macht die Suche nach Dokumenten oft sehr schwierig.
+
+**Sarah:** Verstehe. Das Ziel ist also, alle Dokumente zentral in einem einzigen System zu speichern?
+
+**Markus Schneider:** Genau. Jeder berechtigte Mitarbeiter soll schnell auf die benötigten Dokumente zugreifen können.
+
+**Sarah:** Wer wird dieses System hauptsächlich nutzen?
+
+**Markus Schneider:** Unsere Exportabteilung, die Finanzabteilung, das Logistikteam und die Administratoren.
+
+**Sarah:** Sollen alle Benutzer dieselben Zugriffsrechte haben?
+
+**Markus Schneider:** Nein, auf keinen Fall. Besonders Finanzdokumente dürfen nicht von allen Mitarbeitern eingesehen werden.
+
+**Sarah:** Also benötigen wir eine rollenbasierte Zugriffskontrolle.
+
+**Markus Schneider:** Genau das.
+
+**Sarah:** Lassen Sie uns über den Dokumentenupload sprechen. Welche Dateiformate möchten Sie unterstützen?
+
+**Markus Schneider:** Hauptsächlich PDF-Dateien. Fast alle unsere offiziellen Dokumente liegen bereits im PDF-Format vor.
+
+**Sarah:** Soll ein Mitarbeiter mehrere Dokumente zu einer einzigen Lieferung hochladen können?
+
+**Markus Schneider:** Ja. Zu jeder Sendung gehören mehrere Dokumente, und alle sollten gemeinsam gespeichert werden.
+
+**Sarah:** Welche Informationen sollen zusätzlich zu jedem Dokument gespeichert werden?
+
+**Markus Schneider:** Rechnungsnummer, Käufername, Versanddatum, Zielland, Dokumententyp und die Sendungsnummer.
+
+**Sarah:** Soll die Rechnungsnummer eindeutig sein?
+
+**Markus Schneider:** Ja, jede Rechnung hat eine eindeutige Nummer.
+
+**Sarah:** Kommen wir zur Suche. Wie möchten Ihre Mitarbeiter Dokumente finden?
+
+**Markus Schneider:** Das Wichtigste ist die Suche nach Rechnungsnummer, Käufername oder Versanddatum. Außerdem wäre eine Suche nach Sendungsnummer sehr hilfreich.
+
+**Sarah:** Soll die Suche auch mehrere Filter gleichzeitig unterstützen?
+
+**Markus Schneider:** Ja. Zum Beispiel möchten wir nach einem bestimmten Käufer und einem bestimmten Zeitraum suchen können.
+
+**Sarah:** Verstanden.
+
+**Sarah:** Was passiert, wenn ein Dokument versehentlich doppelt hochgeladen wird?
+
+**Markus Schneider:** Das System sollte den Benutzer warnen oder zumindest anzeigen, dass bereits ein Dokument mit derselben Rechnungsnummer existiert.
+
+**Sarah:** Gute Idee. Möchten Sie Dokumente später aktualisieren können?
+
+**Markus Schneider:** Ja, aber nur berechtigte Mitarbeiter sollten Dokumente ersetzen oder bearbeiten dürfen.
+
+**Sarah:** Wer darf Dokumente löschen?
+
+**Markus Schneider:** Eigentlich nur der Administrator. Normale Mitarbeiter sollten Dokumente nicht löschen können.
+
+**Sarah:** Das ergibt Sinn.
+
+**Sarah:** Lassen Sie uns über die Benutzerrollen sprechen. Welche Rollen benötigen Sie?
+
+**Markus Schneider:** Administrator, Exportmitarbeiter, Finanzmitarbeiter und Logistikmitarbeiter.
+
+**Sarah:** Welche Berechtigungen soll jede Rolle haben?
+
+**Markus Schneider:** Exportmitarbeiter dürfen Dokumente hochladen und allgemeine Exportdokumente ansehen. Die Finanzabteilung darf zusätzlich Rechnungen und finanzielle Unterlagen sehen. Das Logistikteam benötigt Packlisten und Versanddokumente, aber keine Finanzinformationen. Administratoren sollen vollständigen Zugriff auf das gesamte System haben.
+
+**Sarah:** Also werden sensible Finanzdokumente nur für autorisierte Benutzer sichtbar sein.
+
+**Markus Schneider:** Genau.
+
+**Sarah:** Soll das System protokollieren, wer ein Dokument hochgeladen oder geändert hat?
+
+**Markus Schneider:** Ja, das wäre sehr wichtig. Wir möchten jederzeit nachvollziehen können, welcher Mitarbeiter welche Änderungen vorgenommen hat.
+
+**Sarah:** Das bedeutet, Sie benötigen ein Audit-Protokoll.
+
+**Markus Schneider:** Richtig.
+
+**Sarah:** Möchten Sie Dokumente auch herunterladen können?
+
+**Markus Schneider:** Ja, selbstverständlich. Berechtigte Benutzer sollten PDF-Dateien jederzeit herunterladen können.
+
+**Sarah:** Sollen mehrere Dokumente gleichzeitig heruntergeladen werden können?
+
+**Markus Schneider:** Das wäre praktisch, besonders wenn eine komplette Sendung geprüft wird.
+
+**Sarah:** Verstanden.
+
+**Sarah:** Benötigen Sie Benachrichtigungen?
+
+**Markus Schneider:** Ja. Wenn wichtige Dokumente hochgeladen oder aktualisiert werden, sollte der zuständige Mitarbeiter per E-Mail informiert werden.
+
+**Sarah:** Möchten Sie auch Erinnerungen erhalten, wenn Dokumente fehlen?
+
+**Markus Schneider:** Ja, das wäre hilfreich. Vor dem Versand sollten wir automatisch informiert werden, falls noch Dokumente fehlen.
+
+**Sarah:** Das notiere ich.
+
+**Sarah:** Welche Berichte wären für Ihr Unternehmen nützlich?
+
+**Markus Schneider:** Wir möchten Berichte über die Anzahl der Sendungen, hochgeladene Dokumente, fehlende Dokumente und Exporte nach Ländern erhalten. Außerdem wäre ein Bericht über die Aktivitäten der Benutzer hilfreich.
+
+**Sarah:** Gut.
+
+**Sarah:** Gibt es besondere Anforderungen an die Sicherheit?
+
+**Markus Schneider:** Ja. Alle Dokumente müssen sicher gespeichert werden. Passwörter sollen verschlüsselt sein, regelmäßige Datensicherungen sind notwendig und der Zugriff muss vollständig rollenbasiert erfolgen.
+
+**Sarah:** Gibt es zukünftige Erweiterungen, die wir berücksichtigen sollten?
+
+**Markus Schneider:** Später möchten wir das System mit unserem ERP-System verbinden und elektronische Signaturen integrieren. Außerdem wäre eine Cloud-Synchronisation interessant.
+
+**Sarah:** Das ist hilfreich. Wir werden das System so entwerfen, dass solche Erweiterungen später möglich sind.
+
+**Sarah:** Ich fasse unser Gespräch kurz zusammen. Das System soll alle Exportdokumente digital speichern. Mitarbeiter können PDF-Dateien hochladen, Dokumente anhand der Rechnungsnummer, des Käufernamens, der Sendungsnummer oder des Versanddatums suchen und berechtigte Dokumente herunterladen. Außerdem wird es rollenbasierte Zugriffsrechte, Audit-Protokolle, Benachrichtigungen, Berichte und eine sichere Dokumentenverwaltung geben. Das System soll außerdem für zukünftige ERP-Integrationen und elektronische Signaturen erweiterbar sein.
+
+**Markus Schneider:** Ja, genau das stellen wir uns vor.
+
+**Sarah:** Perfekt. Ich werde auf Grundlage unseres heutigen Gesprächs das Software Requirements Specification Dokument erstellen und Ihnen zur Überprüfung zusenden.
+
+**Markus Schneider:** Hervorragend. Vielen Dank, Sarah. Sie haben unsere Anforderungen sehr gut verstanden.
+
+**Sarah:** Vielen Dank. Es hat mich gefreut, mit Ihnen zu sprechen. Ich wünsche Ihnen einen schönen Tag.
+
+**Markus Schneider:** Danke, Ihnen ebenfalls. Auf Wiederhören.
+
+**Sarah:** Auf Wiederhören.

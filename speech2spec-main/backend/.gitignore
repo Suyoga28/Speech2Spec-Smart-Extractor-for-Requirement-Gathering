@@ -1,0 +1,43 @@
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database files
+*.db
+*.sqlite3
+
+# Environment variables (API keys - never push this)
+.env
+
+# Uploaded files
+user_uploads/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model/binary files
+*.bin
+*.pt
+*.pth
+*.onnx
+*.h5
+*.pkl
+
+# Node
+node_modules/
+
+# Build output
+dist/
+build/

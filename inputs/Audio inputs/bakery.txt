@@ -1,0 +1,97 @@
+Sarah: Good morning! Am I speaking with Mr. Aaron Roy?
+
+Aaron Roy: Yes, this is Aaron.
+
+Sarah: Hi Aaron, I'm Sarah, the Business Analyst assigned to your bakery website project. Thanks for taking some time today.
+
+Aaron Roy: Good morning, Sarah. No problem. I've actually been waiting for this meeting because we've wanted a proper website for a long time.
+
+Sarah: That's great to hear. Today's discussion is mainly to understand your business and gather all the requirements. I'll ask a few questions about how your bakery works and what you'd like the website to do. Does that sound okay?
+
+Aaron Roy: Yes, absolutely.
+
+Sarah: Great. To begin with, could you tell me a little about your bakery?
+
+Aaron Roy: Sure. Our bakery is called Sweet Crumbs. We started as a home bakery about three years ago, and now we've opened our own physical store. We mainly sell birthday cakes, pastries, cupcakes, cookies, brownies, breads, and some seasonal desserts.
+
+Sarah: That's nice. How do customers usually place orders right now?
+
+Aaron Roy: Mostly through WhatsApp and Instagram. Some people call us directly, but almost everything is handled manually. Customers keep asking for prices, available flavors, delivery dates, and customization options.
+
+Sarah: So your team manually replies to every customer?
+
+Aaron Roy: Yes, and that's becoming a problem. Some days we get fifty or sixty messages, and many of them ask exactly the same questions. It takes a lot of time.
+
+Sarah: I can imagine. So one of the main goals is to automate the ordering process.
+
+Aaron Roy: Exactly. I want customers to visit the website, browse products, place orders, make payments, and receive confirmation without having to contact us.
+
+Sarah: Understood. Who will be using the system?
+
+Aaron Roy: Customers, myself, and two staff members who help manage the orders every day.
+
+Sarah: Should customers be required to register before placing an order?
+
+Aaron Roy: I'd like to keep both options. Some customers just want to order quickly without creating an account, while regular customers can register and save their details for future orders.
+
+Sarah: That makes sense. What information should be collected during registration?
+
+Aaron Roy: Name, email address, mobile number, and password. Delivery addresses can also be saved for future orders.
+
+Sarah: Okay. Now let's talk about your products. What details should customers see for each item?
+
+Aaron Roy: Every product should have a clear photo, product name, description, ingredients, price, and whether it's eggless or contains allergens like nuts.
+
+Sarah: Can products have different sizes?
+
+Aaron Roy: Yes. Cakes usually come in one kilogram, one and a half kilograms, and two kilograms. The price changes depending on the size.
+
+Sarah: What about flavors?
+
+Aaron Roy: Customers should be able to choose from available flavors like chocolate, vanilla, black forest, pineapple, red velvet, butterscotch, and so on.
+
+Sarah: Alright. Now let's discuss how a customer places an order.
+
+Aaron Roy: The customer selects a product, chooses the size and flavor, enters the custom message, uploads an image if needed, selects either pickup or delivery, chooses the preferred date, makes the payment, and receives an order confirmation.
+
+Sarah: Understood. Let's move on to payments. Which payment methods would you like to support?
+
+Aaron Roy: UPI, debit cards, credit cards, net banking, and cash during pickup.
+
+Sarah: Should online payment always be compulsory?
+
+Aaron Roy: Not always. Small orders can be paid during pickup, but for custom cakes above a certain amount, I'd like customers to pay at least fifty percent in advance.
+
+Sarah: What should happen if the payment fails?
+
+Aaron Roy: The order should stay in a pending state until the payment is completed successfully.
+
+Sarah: Perfect. Let's talk about the admin panel now. What would you like to manage there?
+
+Aaron Roy: I should be able to add new products, edit prices, update flavors, create offers, manage delivery charges, block holiday dates, and view customer orders.
+
+Sarah: What about your staff members?
+
+Aaron Roy: Staff should only be allowed to update order statuses. Only I should have permission to change prices, delete products, or manage users.
+
+Sarah: So role-based access is required.
+
+Aaron Roy: Yes, exactly.
+
+Sarah: Do you have any future plans for the business that we should keep in mind while designing the system?
+
+Aaron Roy: Yes. If everything goes well, we plan to open more branches in the future. Maybe later we'll also have a mobile app, but that's not required right now.
+
+Sarah: That's helpful to know. We'll make sure the system is scalable. Let me quickly summarize everything we've discussed. Customers will be able to browse products, customize cakes, upload reference images, choose delivery or pickup, make payments, and track their orders. They can either register or continue as guests. On the admin side, you'll manage products, prices, offers, delivery settings, customer orders, staff permissions, inventory alerts, reports, and coupon codes. Staff members will have limited access, while you'll have full administrative control.
+
+Aaron Roy: Yes, that's exactly what I need.
+
+Sarah: Great. I'll prepare the Software Requirements Specification document based on today's discussion and send it to you for review.
+
+Aaron Roy: Perfect. Thank you for understanding our requirements so clearly.
+
+Sarah: You're welcome. Thank you for your time. Have a wonderful day.
+
+Aaron Roy: You too. Goodbye.
+
+Sarah: Goodbye.

@@ -1,0 +1,7 @@
+project/public/demo.mp4
+node_modules/
+venv/
+__pycache__/
+chroma_db/
+*.db
+vosk-model*/

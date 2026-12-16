@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --black: #050508;
+  --white: #ffffff;
+  --lavender-bg: #c8aef0;
+  --lavender-light: #d8c8ff;
+  --peach: #fde9c5;
+  --cyan: #00e5cc;
+  --dark-card: #1a1a2e;
+  --gray-card: #2d2d3a;
+}
+
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  background: var(--black);
+  color: var(--white);
+  overflow-x: hidden;
+}
+
+@keyframes borderPulse {
+  0%,100% { border-color: rgba(0,229,204,.4); }
+  50%      { border-color: rgba(0,229,204,.9); }
+}
+@keyframes slideIn {
+  from { opacity:0; transform:translateX(-24px); }
+  to   { opacity:1; transform:translateX(0); }
+}

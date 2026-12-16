@@ -1,0 +1,10 @@
+flask
+flask-cors
+groq
+httpx
+python-docx
+werkzeug
+gunicorn
+psycopg2-binary
+python-dotenv
+pymupdf
