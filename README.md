@@ -161,4 +161,11 @@ The Flask API includes routes for health status (`GET /`), account signup/login,
 
 Issues and pull requests are welcome. When reporting a problem, include the steps to reproduce it and relevant error messages, but do not include API keys or private data.
 
+## 👥 Team & Contributors
+- Suyoga Gaikwad
+- Kshitij Bhalsane
+- Tejaswini Chaudhari
+- Sunidhi Kondekar
+
+
 If Speech2Spec is useful to you, consider starring the repository ⭐
