@@ -150,12 +150,6 @@ Never commit API keys, database passwords, or other credentials. Use your deploy
 
 The Flask API includes routes for health status (`GET /`), account signup/login, file upload, document and session management, transcript updates, insights, transcript Q&A, chat history, and Q&A export. The frontend is configured to call the backend URL supplied through `VITE_API_URL`.
 
-## 🧩 Troubleshooting
-
-- **Backend reports a missing API key:** set `DEEPGRAM_API_KEY` and `GROQ_API_KEY` in the terminal that starts Flask.
-- **Frontend cannot reach the API:** confirm Flask is listening on port 5000 and that `VITE_API_URL` points to it; restart Vite after changing `.env.local`.
-- **Upload is rejected:** the backend currently allows MP3, WAV, TXT, DOCX, and PDF files.
-- **Database connection fails:** remove `DATABASE_URL` to use local SQLite, or verify your PostgreSQL URL and network access.
 
 ## 🤝 Contributing
 
